@@ -1,3 +1,4 @@
-Welcome to the MemoriesOn wiki!
+Memories Online
+-------
 
-[买房](买房)
+[买房](wiki/买房)
