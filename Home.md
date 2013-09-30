@@ -9,6 +9,8 @@ Memories Online
 
 ## 技术
 
+[Java技术](java-home)
+
 ## 工作/处事
 
 ## 旅行
