@@ -20,6 +20,8 @@ JPDA:
 
 ASM
 
+javassist
+
 aspectj(涉及部分bytecode的操作)
 
 ### Java中的socks代理
