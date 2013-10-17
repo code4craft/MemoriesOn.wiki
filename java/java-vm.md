@@ -30,3 +30,6 @@ OIO可用：
 
 NIO无法享受这个代理
 	
+### JVM学习资料
+
+[为什么不要读HotSpot源码](http://www.slideshare.net/RednaxelaFX/hotspot-vm20120303)
