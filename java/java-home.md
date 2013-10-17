@@ -3,7 +3,7 @@ Java相关知识
 
 ## JDK
 
-## JVM
+## [JVM](java-vm)
 
 ## 多线程
 

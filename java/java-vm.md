@@ -1,0 +1,32 @@
+Java VM相关
+-------
+讨论组：
+
+[http://hllvm.group.iteye.com/](http://hllvm.group.iteye.com/)
+
+RednaxelaFX活跃的组，质量很高
+
+### Java如何debug:
+
+JPDA:
+
+[http://www.ibm.com/developerworks/cn/java/j-lo-jpda1/](http://www.ibm.com/developerworks/cn/java/j-lo-jpda1/)
+
+### Java如何设置agent:
+
+[http://blog.csdn.net/qyongkang/article/details/7799603](http://blog.csdn.net/qyongkang/article/details/7799603)
+
+### Java如何操作bytecode:
+
+ASM
+
+aspectj(涉及部分bytecode的操作)
+
+### Java中的socks代理
+
+OIO可用：
+
+	-DsocksProxyHost=127.0.0.1 -DsocksProxyPort=40310
+
+NIO无法享受这个代理
+	
