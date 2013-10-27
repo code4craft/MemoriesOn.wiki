@@ -14,7 +14,13 @@ JPDA:
 
 ### Java如何设置agent:
 
+JDK5:
 [http://blog.csdn.net/qyongkang/article/details/7799603](http://blog.csdn.net/qyongkang/article/details/7799603)
+
+JDK6:
+AttachAPI 可动态触发
+[http://qyongkang.iteye.com/blog/1628000](http://qyongkang.iteye.com/blog/1628000)
+
 
 ### Java如何操作bytecode:
 
@@ -35,3 +41,9 @@ NIO无法享受这个代理
 ### JVM学习资料
 
 [为什么不要读HotSpot源码](http://www.slideshare.net/RednaxelaFX/hotspot-vm20120303)
+
+### HotSpot后门
+
+Serviceability Agent
+
+[http://rednaxelafx.iteye.com/blog/727938](http://rednaxelafx.iteye.com/blog/727938)
