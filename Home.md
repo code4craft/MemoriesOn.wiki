@@ -17,6 +17,10 @@ Memories Online
 
 ## 工作/处事
 
+## 游戏
+
+[手机游戏](wiki/mobile-game-home)
+
 ## 旅行
 
 ## 见闻/实事
