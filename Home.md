@@ -21,6 +21,10 @@ Memories Online
 
 [手机游戏](wiki/mobile-game-home)
 
+## 漫画
+
+[漫画](wiki/漫画)
+
 ## 旅行
 
 ## 见闻/实事
