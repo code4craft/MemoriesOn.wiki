@@ -17,6 +17,8 @@ Memories Online
 
 ## 工作/处事
 
+[2013年个人计划](wiki/plan2013)
+
 ## 游戏
 
 [手机游戏](wiki/mobile-game-home)
