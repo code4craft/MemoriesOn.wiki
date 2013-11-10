@@ -42,6 +42,10 @@ NIO无法享受这个代理
 
 [为什么不要读HotSpot源码](http://www.slideshare.net/RednaxelaFX/hotspot-vm20120303)
 
+[Maxine VM](http://file.ithome.com.tw/20130806/A2-1425%20-%201510.pdf)
+
+[MaxineVM](https://wikis.oracle.com/display/MaxineVM/Home)
+
 ### HotSpot后门
 
 Serviceability Agent
