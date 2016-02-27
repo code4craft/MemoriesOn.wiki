@@ -34,3 +34,9 @@ Memories Online
 ## 旅行
 
 ## 见闻/实事
+
+## 健康
+
+[胃病](wiki/stomach)
+
+[腰](wiki/waist)
